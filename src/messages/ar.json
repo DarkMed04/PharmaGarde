@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "name": "PharmaGard"
+  },
+  "header": {
+    "cityLabel": "العيون",
+    "nightShift": "الحراسة الليلية",
+    "allPharmacies": "كل الصيدليات",
+    "updatedAt": "محدّث اليوم",
+    "mapView": "الخريطة"
+  },
+  "actions": {
+    "findNearest": "أقرب صيدلية",
+    "locating": "جاري تحديد الموقع...",
+    "searchPlaceholder": "ابحث باسم الصيدلية أو الحي...",
+    "call": "اتصال",
+    "directions": "الاتجاهات"
+  },
+  "card": {
+    "openNow": "حراسة ليلية",
+    "regularHours": "توقيت عادي",
+    "km": "كم"
+  },
+  "footer": {
+    "disclaimer": "المعلومات إرشادية. يُرجى التأكد عبر الاتصال الهاتفي قبل التوجه للصيدلية."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "brand": {
+    "name": "PharmaGard",
+    "subtitle": "Pharmacies de garde au Maroc"
+  },
+  "header": {
+    "nightShift": "Garde de nuit",
+    "allPharmacies": "Toutes",
+    "updatedAt": "Mis à jour aujourd'hui",
+    "mapView": "Carte",
+    "cityLabel": "Laâyoune"
+  },
+  "actions": {
+    "findNearest": "La plus proche",
+    "locating": "Localisation...",
+    "call": "Appeler",
+    "directions": "Itinéraire",
+    "searchPlaceholder": "Rechercher une pharmacie ou un quartier..."
+  },
+  "card": {
+    "openNow": "Ouverte maintenant",
+    "regularHours": "Horaire normal",
+    "isOpenQuestion": "Est-elle ouverte ?",
+    "yes": "Oui",
+    "no": "Non",
+    "km": "km"
+  },
+  "footer": {
+    "disclaimer": "Données collectées localement. Veuillez appeler la pharmacie avant de vous déplacer."
+  }
+}

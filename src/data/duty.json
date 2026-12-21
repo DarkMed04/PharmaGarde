@@ -1,0 +1,18 @@
+{
+  "updatedAt": "2026-12-21",
+  "nightShiftIds": [
+    "ph-farouk",
+    "ph-internationale",
+    "ph-mekka",
+    "ph-wifaq"
+  ],
+  "schedule": {
+    "2026-12-21": [
+      "ph-farouk",
+      "ph-internationale",
+      "ph-mekka",
+      "ph-wifaq"
+    ]
+  },
+  "customPharmacies": []
+}

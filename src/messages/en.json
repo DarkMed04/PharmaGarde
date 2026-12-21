@@ -1,0 +1,27 @@
+{
+  "brand": {
+    "name": "PharmaGard"
+  },
+  "header": {
+    "cityLabel": "Laayoune",
+    "nightShift": "Night shift",
+    "allPharmacies": "All pharmacies",
+    "updatedAt": "Updated today",
+    "mapView": "Map"
+  },
+  "actions": {
+    "findNearest": "Find nearest",
+    "locating": "Locating...",
+    "searchPlaceholder": "Search by pharmacy name or district...",
+    "call": "Call",
+    "directions": "Directions"
+  },
+  "card": {
+    "openNow": "On duty",
+    "regularHours": "Regular hours",
+    "km": "km"
+  },
+  "footer": {
+    "disclaimer": "Information is indicative. Please call the pharmacy to confirm before heading out."
+  }
+}
