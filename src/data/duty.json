@@ -1,18 +1,99 @@
 {
   "updatedAt": "2026-12-21",
   "nightShiftIds": [
-    "ph-farouk",
-    "ph-internationale",
-    "ph-mekka",
-    "ph-wifaq"
+    "custom-el-yousr",
+    "custom-ezzahrae",
+    "custom-al-aal",
+    "custom-et-temli"
   ],
   "schedule": {
     "2026-12-21": [
-      "ph-farouk",
-      "ph-internationale",
-      "ph-mekka",
-      "ph-wifaq"
+      "custom-el-yousr",
+      "custom-ezzahrae",
+      "custom-al-aal",
+      "custom-et-temli"
+    ],
+    "2026-12-22": [
+      "custom-el-yousr",
+      "custom-ezzahrae",
+      "custom-al-aal",
+      "custom-et-temli"
+    ],
+    "2026-12-23": [
+      "custom-el-yousr",
+      "custom-ezzahrae",
+      "custom-al-aal",
+      "custom-et-temli"
+    ],
+    "2026-12-24": [
+      "custom-el-yousr",
+      "custom-ezzahrae",
+      "custom-al-aal",
+      "custom-et-temli"
+    ],
+    "2026-12-25": [
+      "custom-el-yousr",
+      "custom-ezzahrae",
+      "custom-al-aal",
+      "custom-et-temli"
+    ],
+    "2026-12-26": [
+      "custom-el-yousr",
+      "custom-ezzahrae",
+      "custom-al-aal",
+      "custom-et-temli"
+    ],
+    "2026-12-27": [
+      "custom-el-yousr",
+      "custom-ezzahrae",
+      "custom-al-aal",
+      "custom-et-temli"
     ]
   },
-  "customPharmacies": []
+  "customPharmacies": [
+    {
+      "id": "custom-el-yousr",
+      "nameAr": "صيدلية اليسر",
+      "nameFr": "Pharmacie El Yousr",
+      "district": "شارع السمارة",
+      "address": "تجزئة 707 خلف محكمة الإستئناف",
+      "phone": "+212528996584",
+      "normalHours": null,
+      "lat": 0,
+      "lng": 0
+    },
+    {
+      "id": "custom-ezzahrae",
+      "nameAr": "صيدلية الزهراء",
+      "nameFr": "Pharmacie Ezzahrae",
+      "district": "حي مولاي رشيد",
+      "address": "شارع المغرب العربي قرب مقهى STARBACKS",
+      "phone": "+212529150912",
+      "normalHours": null,
+      "lat": 0,
+      "lng": 0
+    },
+    {
+      "id": "custom-al-aal",
+      "nameAr": "صيدلية العال",
+      "nameFr": "Pharmacie Al Aal",
+      "district": "مدينة الوفاق",
+      "address": "بلوك س الكبيرة رقم 869 (وراء السوق النموذجي الوفاق) قرب مسجد عائشة ام المؤمنين",
+      "phone": "+212708262786",
+      "normalHours": null,
+      "lat": 0,
+      "lng": 0
+    },
+    {
+      "id": "custom-et-temli",
+      "nameAr": "صيدلية التملي",
+      "nameFr": "Pharmacie Et-Temli",
+      "district": "مدينة 25 مارس",
+      "address": "بلوك Y (قرب مدرسة أسامة بن زيد وثانوية 11 يناير) · 0609552021",
+      "phone": "+212808601085",
+      "normalHours": null,
+      "lat": 0,
+      "lng": 0
+    }
+  ]
 }
